@@ -1,5 +1,8 @@
 # -*- coding: utf-8 -*-
 """
+The generation decrement case is not applicable to dryers, because they don't have a feature of adding more load.
+The code is just created testing purposes, to see if the dispatching logic works."""
+"""
 Results for Dryer_B1_gen_dec.py (Dryer): fleet plots, per-unit metrics (delta_P, energy, response
 time, time in LOAD), capacity factor, and one summary text file.
 """
