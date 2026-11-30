@@ -1,5 +1,8 @@
 # -*- coding: utf-8 -*-
 """
+The generation decrement case is not applicable to dryers, because they don't have a feature of adding more load.
+The code is just created testing purposes, to see if the dispatching logic works."""
+"""
 FLC DEC (load-up) test. Every dryer cycle runs at a flat AVG_KW (the element cycling on/off; same energy as the
 schedule). A dispatched running dryer keeps its heating element on continuously and runs at LOAD_KW = RATED_KW.
 It dries faster, so its cycle gets shorter: each minute at LOAD dries LOAD_UP_FRACTION (= LOAD_KW / AVG_KW)
